@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pcap
+*.pcapng
+*.zip
+reports/
+samples/
+cybersec_project_1/
+wireshark-tutorial-Emotet-traffic/
