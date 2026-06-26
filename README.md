@@ -27,7 +27,7 @@ Scores are fused with weights (0.35 / 0.20 / 0.15 / 0.30) into a single
 ## Installation
 
 ```bash
-git clone https://github.com/yourname/pcap-profiler
+git clone https://github.com/C4tw0man/pcap-profiler
 cd pcap-profiler
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
